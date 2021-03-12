@@ -6,6 +6,5 @@ A Qt tray-type application that allows for capturing (via user-selectable area o
 
 - [Background](background)
 - [Quickstart](quickstart)
-- [ManagingEvidence](evidence)
+- [Evidence](evidence)
 - [Developer](developer)
-- [License](license)
