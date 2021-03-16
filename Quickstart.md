@@ -1,22 +1,22 @@
-Download and Install
+👕 Download and Install
 --------------
 
 Download the current release from [our page](https://github.com/theparanoids/ashirt/releases). 
 
-### OSX
+### 🍏 OSX
 
 Mount the DMG, and move ashirt.app into your /Applicaions folder. Launch ashirt from your /Applications folder, through Spolight, or `open -a ashirt` in the terminal.
 
-### Windows
+### 💻 Windows
 
 Windows builds are not provided at this time. The applicaition successfully builds and functions, but there is no recommended screenshot utility at this time.
 
-### Linux
+### 🖥️ Linux
 
 Set the executable bit on the downloaded appimage.
 `chmod +x ashirt-v1.0.1-linux.appimage`
 
-### Locate the ashirt tray icon
+### 👕 Locate the ashirt tray icon
 
 [[/image/tray_settings.png]]
 
@@ -55,11 +55,11 @@ Authentication to the ashirt server is managed via API keys that you can generat
 
 Once the above is configured, save the settings and you can now select an operation. Open the tray, and under `Select Operation`, choose an operation to start using the application. Note that whenever you change the host path, the list of operations will be updated
 
-### Switching Operations
+### 💼 Switching Operations
 
 To change operations, navigate to `Select Operation` and choose one of the operations exposed in the list. If the operation you are looking for is not in the list, you can refresh the list by closing and re-opening the tray menu, or check with the operation owner to ensure that you have write access to that operation.
 
-Submit Evidence
+🔍 Submit Evidence
 --------------
 Try capturing the screen with the configured hotkey, or selecting `Capture Screen Area` from the tray. Add an optional description, tags, and then submit to the current operation.
 
@@ -68,7 +68,7 @@ Try capturing the screen with the configured hotkey, or selecting `Capture Scree
 [[/image/submit.png]]
 
 
-Screenshot Requirements
+📷 Screenshot Requirements
 --------------
 This application requires taking screenshots from the command line. The application _must_:
 
@@ -86,7 +86,7 @@ This tool will replace the above filename with `%file` as noted below:
 
 Note: this application expects a _single, basic command_. While piping output to another command _may_ work, it is not guaranteed. Likewise, providing multiple commands on the same "line" _may_ work, but is also not guaranteed. Officially, both of these techniques are unsupported.
 
-Shortcuts
+⌨️ Shortcuts
 --------------
 Global shortcut keys can be registered with your computer, depending on the exact operating system. These shortcuts may conflict with shortcuts for a given application, where it is unclear which shortcut will trigger. All this is to say that this feature, while supported, may not work perfectly every time. That said, here is how you configure shortcuts:
 
