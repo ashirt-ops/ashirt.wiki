@@ -68,7 +68,7 @@ To change operations, navigate to `Select Operation` and choose one of the opera
 
 🔍 4. Submit Evidence
 --------------
-Try capturing the screen with the configured hotkey, or selecting `Capture Screen Area` from the tray. Add an optional description, tags, and then submit to the current operation.
+Try capturing the screen with the configured hotkey, or selecting `Capture Screen Area` from the tray. Add an optional description, tags, and then submit to the current operation. **NOTE** On Mac you will need to give ashirt the `Screen Recording` authorization in `Security & Privacy > Privacy` in your system settings.
 
 [[/image/capture.png]]
 
