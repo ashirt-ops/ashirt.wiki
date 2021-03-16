@@ -54,6 +54,12 @@ On Mac the system screenshot shorcuts are `Shift+Meta+3` and `Shift+Meta+4` for 
 
 Authentication to the ashirt server is managed via API keys that you can generate when logged into the web interface. Once you login use the dropdown menu in the top right to select `Account Settings` and navigate to the `API Keys` tab in the left rail.
 
+![API Keys](image/api-keys.png)
+
+You'll see a `Create new API Key` button. Click this button to generate a new API key. A modal will pop up with your access key and secret key pair. Don't close this modal without saving the secret key somewhere because you won't be able to see it again.
+
+![New API Key](image/new-api-key.png)
+
 Once the above is configured, save the settings and you can now select an operation. Open the tray, and under `Select Operation`, choose an operation to start using the application. Note that whenever you change the host path, the list of operations will be updated
 
 ### 💼 Switching Operations
