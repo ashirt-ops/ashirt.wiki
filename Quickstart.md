@@ -16,11 +16,12 @@ Windows builds are not provided at this time. The applicaition successfully buil
 Set the executable bit on the downloaded appimage.
 `chmod +x ashirt-v1.0.1-linux.appimage`
 
-### 👕 Locate the ashirt tray icon
+👕 Locate the ashirt tray icon
+--------------
 
 [[/image/tray_settings.png]]
 
-Configure ashirt
+📑 Configure ashirt
 --------------
 
 ### Select Settings
@@ -38,7 +39,7 @@ On the first launch, the user must first set up an appropriate configuration. Wh
 | Capture Window Command          | The CLI command to take of a given window, and save to a file                                                                |
 | [Capture Area Command] Shortcut | The key combination used (at a system level) to trigger the capture window command                                           |
 
-On Mac the system screenshot shorcuts are `Crtl+Meta+3` and `Crtl+Meta+4` for window and area respectively. An unreserved, similar combination can be configured in ashirt with `Shift+Meta+3` and `Shift+Meta+4`.
+On Mac the system screenshot shorcuts are `Shift+Meta+3` and `Shift+Meta+4` for window and area respectively. An unreserved, similar combination can be configured in ashirt with `Crtl+Meta+3` and `Crtl+Meta+4`.
 
 ### Server Settings
 
