@@ -8,6 +8,8 @@ Previous evidence can be reviewed by navigating to `View Accumulated Evidence`, 
 
 From here you can submit the evidence, if not already submitted. Or, you may delete the file (even if previously submitted -- doing so will remove the file locally, but keep the website copy)
 
+[[/image/evidence_manager.png]]
+
 ### Filtering Evidence
 
 Filtering can be done by specifying items in `key:value` format. Multiple filters can be added by adding a space between each filter. Keys and values are case insensitive.

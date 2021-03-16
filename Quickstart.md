@@ -9,7 +9,7 @@ Mount the DMG, and move ashirt.app into your /Applicaions folder. Launch ashirt 
 
 ### Windows
 
-Windows builds are not provided at this time. The applicaition successfully builds and functions, but there is no reccommended screenshot utility at this time.
+Windows builds are not provided at this time. The applicaition successfully builds and functions, but there is no recommended screenshot utility at this time.
 
 ### Linux
 
