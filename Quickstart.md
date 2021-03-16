@@ -1,4 +1,4 @@
-👕 Download and Install
+👕 1. Download and Install
 --------------
 
 Download the current release from [our page](https://github.com/theparanoids/ashirt/releases). 
@@ -16,12 +16,12 @@ Windows builds are not provided at this time. The applicaition successfully buil
 Set the executable bit on the downloaded appimage.
 `chmod +x ashirt-v1.0.1-linux.appimage`
 
-👕 Locate the ashirt tray icon
+👕 2. Locate the ashirt tray icon
 --------------
 
 [[/image/tray_settings.png]]
 
-📑 Configure ashirt
+📑 3. Configure ashirt
 --------------
 
 ### Select Settings
@@ -60,7 +60,7 @@ Once the above is configured, save the settings and you can now select an operat
 
 To change operations, navigate to `Select Operation` and choose one of the operations exposed in the list. If the operation you are looking for is not in the list, you can refresh the list by closing and re-opening the tray menu, or check with the operation owner to ensure that you have write access to that operation.
 
-🔍 Submit Evidence
+🔍 4. Submit Evidence
 --------------
 Try capturing the screen with the configured hotkey, or selecting `Capture Screen Area` from the tray. Add an optional description, tags, and then submit to the current operation.
 
