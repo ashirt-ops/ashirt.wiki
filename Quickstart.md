@@ -1,4 +1,5 @@
-## Quickstart
+Download and Install
+--------------
 
 Download the current release from [our page](https://github.com/theparanoids/ashirt/releases). 
 
@@ -6,9 +7,21 @@ Download the current release from [our page](https://github.com/theparanoids/ash
 
 Mount the DMG, and move ashirt.app into your /Applicaions folder. Launch ashirt from your /Applications folder, through Spolight, or `open -a ashirt` in the terminal.
 
+### Windows
+
+Windows builds are not provided at this time. The applicaition successfully builds and functions, but there is no reccommended screenshot utility at this time.
+
+### Linux
+
+Set the executable bit on the downloaded appimage.
+`chmod +x ashirt-v1.0.1-linux.appimage`
+
 ### Locate the ashirt tray icon
 
 [[/image/tray_settings.png]]
+
+Configure ashirt
+--------------
 
 ### Select Settings
 
@@ -25,6 +38,8 @@ On the first launch, the user must first set up an appropriate configuration. Wh
 | Capture Window Command          | The CLI command to take of a given window, and save to a file                                                                |
 | [Capture Area Command] Shortcut | The key combination used (at a system level) to trigger the capture window command                                           |
 
+On Mac the system screenshot shorcuts are `Crtl+Meta+3` and `Crtl+Meta+4` for window and area respectively. An unreserved, similar combination can be configured in ashirt with `Shift+Meta+3` and `Shift+Meta+4`.
+
 ### Server Settings
 
 [[/image/settings_server.png]]
@@ -40,9 +55,12 @@ Authentication to the ashirt server is managed via API keys that you can generat
 
 Once the above is configured, save the settings and you can now select an operation. Open the tray, and under `Select Operation`, choose an operation to start using the application. Note that whenever you change the host path, the list of operations will be updated
 
+## Switching Operations
 
-## Screenshot Commands
+To change operations, navigate to `Select Operation` and choose one of the operations exposed in the list. If the operation you are looking for is not in the list, you can refresh the list by closing and re-opening the tray menu, or check with the operation owner to ensure that you have write access to that operation.
 
+Screenshot Requirements
+--------------
 This application requires taking screenshots from the command line. The application _must_:
 
 1. Allow for saving the screenshot to a named file.
@@ -59,8 +77,8 @@ This tool will replace the above filename with `%file` as noted below:
 
 Note: this application expects a _single, basic command_. While piping output to another command _may_ work, it is not guaranteed. Likewise, providing multiple commands on the same "line" _may_ work, but is also not guaranteed. Officially, both of these techniques are unsupported.
 
-### Shortcuts
-
+Shortcuts
+--------------
 Global shortcut keys can be registered with your computer, depending on the exact operating system. These shortcuts may conflict with shortcuts for a given application, where it is unclear which shortcut will trigger. All this is to say that this feature, while supported, may not work perfectly every time. That said, here is how you configure shortcuts:
 
 Within `Settings` next to each capture command is a small text box to provide the shortcut. Each shortcut should add in one or more modifier keys (e.g. `ctrl`) in order to provide less of a chance to interfere with other system/application commands. These modifier keys have reserved names for shortcuts, noted in the below table:
@@ -76,6 +94,4 @@ To specify a shortcut pattern, simply decide on what set of modifier keys you wa
 
 E.g. `Ctrl+Shift+p`
 
-## Switching Operations
 
-To change operations, navigate to `Select Operation` and choose one of the operations exposed in the list. If the operation you are looking for is not in the list, you can refresh the list by closing and re-opening the tray menu, or check with the operation owner to ensure that you have write access to that operation.
