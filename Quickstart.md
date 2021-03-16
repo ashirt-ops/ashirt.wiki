@@ -55,9 +55,18 @@ Authentication to the ashirt server is managed via API keys that you can generat
 
 Once the above is configured, save the settings and you can now select an operation. Open the tray, and under `Select Operation`, choose an operation to start using the application. Note that whenever you change the host path, the list of operations will be updated
 
-## Switching Operations
+### Switching Operations
 
 To change operations, navigate to `Select Operation` and choose one of the operations exposed in the list. If the operation you are looking for is not in the list, you can refresh the list by closing and re-opening the tray menu, or check with the operation owner to ensure that you have write access to that operation.
+
+Submit Evidence
+--------------
+Try capturing the screen with the configured hotkey, or selecting `Capture Screen Area` from the tray. Add an optional description, tags, and then submit to the current operation.
+
+[[/image/capture.png]]
+
+[[/image/submit.png]]
+
 
 Screenshot Requirements
 --------------
