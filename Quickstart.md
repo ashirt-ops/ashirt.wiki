@@ -28,20 +28,7 @@ Set the executable bit on the downloaded appimage.
 
 On the first launch, the user must first set up an appropriate configuration. When the tray displays, open the tray and select `Settings`. From here, you will be presented with some options.
 
-### General Settings
-
-[[/image/settings_general.png]]
-
-| Field                           | Meaning                                                                                                                      |
-| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Capture Area Command            | The CLI command to take a screenshot of an arbitrary area and save to a file. More on this below                             |
-| [Capture Area Command] Shortcut | The key combination used (at a system level) to trigger the capture area command                                             |
-| Capture Window Command          | The CLI command to take of a given window, and save to a file                                                                |
-| [Capture Area Command] Shortcut | The key combination used (at a system level) to trigger the capture window command                                           |
-
-On Mac the system screenshot shorcuts are `Shift+Meta+3` and `Shift+Meta+4` for window and area respectively. An unreserved, similar combination can be configured in ashirt with `Crtl+Meta+3` and `Crtl+Meta+4`.
-
-### Server Settings
+### Settings
 
 [[/image/settings_server.png]]
 
@@ -50,7 +37,11 @@ On Mac the system screenshot shorcuts are `Shift+Meta+3` and `Shift+Meta+4` for 
 | Evidence Repository             | Where evidence is stored. Note that this is a jumping off point. Files are stored in a subdirectory using the operation name |
 | Access Key                      | The (shorter) base-64 key given by the ashirt frontend (look for this in Account Settings)                                  |
 | Secret Key                      | The (longer) base-64 key given by the ashirt frontend                                                                       |
-| Host Path                       | The http location to the ashirt API server (If you are following the [ashirt-server quickstart](https://github.com/theparanoids/ashirt-server/wiki/Quickstart) this will be `http://localhost:3000`)                                                                                      |
+| Host Path                       | The http location to the ashirt API server (If you are following the [ashirt-server quickstart](https://github.com/theparanoids/ashirt-server/wiki/Quickstart) this will be `http://localhost:3000`)
+| Capture Area Command            | The CLI command to take a screenshot of an arbitrary area and save to a file. More on this below                             |
+| [Capture Area Command] Shortcut | The key combination used (at a system level) to trigger the capture area command                                             |
+| Capture Window Command          | The CLI command to take of a given window, and save to a file                                                                |
+| [Capture Area Command] Shortcut | The key combination used (at a system level) to trigger the capture window command                                                                                      |
 
 Authentication to the ashirt server is managed via API keys that you can generate when logged into the web interface. Once you login use the dropdown menu in the top right to select `Account Settings` and navigate to the `API Keys` tab in the left rail.
 
@@ -61,6 +52,8 @@ You'll see a `Create new API Key` button. Click this button to generate a new AP
 ![New API Key](image/new-api-key.png)
 
 Once the above is configured, save the settings and you can now select an operation. Open the tray, and under `Select Operation`, choose an operation to start using the application. Note that whenever you change the host path, the list of operations will be updated
+
+On Mac the system screenshot shorcuts are `Shift+Meta+3` and `Shift+Meta+4` for window and area respectively. An unreserved, similar combination can be configured in ashirt with `Crtl+Meta+3` and `Crtl+Meta+4`.
 
 ### 💼 Switching Operations
 
